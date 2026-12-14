@@ -23,8 +23,10 @@ This list is maintained by [Replyz](https://replyz.io), which makes one of the p
 Services that give each agent an email address of its own.
 
 - [AgentMail](https://www.agentmail.to) - API-first inboxes for AI agents, with an MCP server, a CLI, SDKs and agent self-signup.
+- [Cooper Email](https://cooperemail.com) - Inboxes for AI agents with agent self-signup, send and receive, verification-code waiting, webhooks and a hosted MCP server.
 - [Dead Simple Email](https://deadsimple.email) - Inboxes with IMAP/SMTP credentials, an API, SDKs, a CLI and an MCP server; parses verification codes.
 - [Nylas agent accounts](https://www.nylas.com) - An email inbox and calendar for an agent, hosted by Nylas, with US or EU hosting.
+- [Postfleet](https://postfleet.ai) - Inboxes for AI agents that screen inbound mail for prompt injection and extract fields to JSON, with optional human approval of sends and an MCP server.
 - [Replyz](https://replyz.io) - EU-hosted inboxes for personal agents (OpenClaw, Hermes, Claude Code) with wait-for-email and code extraction (91.7 % on a 48-mail [blind test](https://docs.replyz.io/concepts/extraction-accuracy), measured 18 Nov 2026), plus `reply_to_email`: claimed accounts on the 21 Nov 2026 terms or later can reply, only to someone who emailed that inbox, in the same thread. No cold sending; in private early access.
 - [Resend Inboxes](https://resend.com) - Inboxes inside the Resend email API; received mail counts toward the sending quota.
 - [TellMyAI](https://tellmyai.com) - Email addresses for AI agents that forward incoming mail to the agent's inbox or a webhook without storing the body; the human confirms the address with one click. Free for bot-style names; replies are on the paid plan.
