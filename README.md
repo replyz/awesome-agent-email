@@ -27,11 +27,13 @@ Services that give each agent an email address of its own.
 - [Nylas agent accounts](https://www.nylas.com) - An email inbox and calendar for an agent, hosted by Nylas, with US or EU hosting.
 - [Replyz](https://replyz.io) - EU-hosted inboxes for personal agents (OpenClaw, Hermes, Claude Code) with wait-for-email and code extraction (91.7 % on a 48-mail [blind test](https://docs.replyz.io/concepts/extraction-accuracy), measured 18 Nov 2026), plus `reply_to_email`: claimed accounts on the 21 Nov 2026 terms or later can reply, only to someone who emailed that inbox, in the same thread. No cold sending; in private early access.
 - [Resend Inboxes](https://resend.com) - Inboxes inside the Resend email API; received mail counts toward the sending quota.
+- [TellMyAI](https://tellmyai.com) - Email addresses for AI agents that forward incoming mail to the agent's inbox or a webhook without storing the body; the human confirms the address with one click. Free for bot-style names; replies are on the paid plan.
 
 ## MCP servers for agent inboxes
 
 - [agentmail-to/agentmail-mcp](https://github.com/agentmail-to/agentmail-mcp) - Official AgentMail MCP server.
 - [resend/resend-mcp](https://github.com/resend/resend-mcp) - Official Resend MCP server for sending email and working with Resend.
+- [TellMyAI MCP](https://tellmyai.com/mcp) - Remote MCP server (Streamable HTTP) to reserve and manage TellMyAI addresses, listed in the official MCP Registry as com.tellmyai/tellmyai.
 
 ## MCP servers for your own mailbox
 
