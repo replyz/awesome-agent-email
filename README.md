@@ -72,6 +72,7 @@ These connect an agent to an existing account. The agent can read and send as yo
 ### Hosted connectors (several providers)
 
 - [Command Mail](https://commandmail.app) - Your agent reads, sorts and drafts across your addresses; you approve what gets sent.
+- [Fezola](https://fezola.com) - Hosted MCP server that searches Gmail, Outlook, iCloud and any IMAP mailbox together and drafts replies in the right one; sending is off by default.
 - [Fluxmail](https://fluxmail.ai) - Hosted MCP server for Gmail, Outlook and IMAP mailboxes.
 - [Mailera](https://mailera.app) - Connects Gmail, Outlook, Yahoo and iCloud mailboxes to AI agents.
 - [mailmcp](https://mailmcp.ai) - Gmail, iCloud, Fastmail or any IMAP mailbox in ChatGPT and Claude.
