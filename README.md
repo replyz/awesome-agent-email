@@ -76,6 +76,7 @@ These connect an agent to an existing account. The agent can read and send as yo
 - [Mailera](https://mailera.app) - Connects Gmail, Outlook, Yahoo and iCloud mailboxes to AI agents.
 - [mailmcp](https://mailmcp.ai) - Gmail, iCloud, Fastmail or any IMAP mailbox in ChatGPT and Claude.
 - [Mailroom](https://usemailroom.app) - Hosted MCP server for any IMAP mailbox: search, read, flag, move and send.
+- [SupaMail](https://www.supamail.dev) - Connects existing IMAP mailboxes to AI assistants over MCP. After setup, searches a cached, synced copy instead of querying the mail server.
 
 ## Agent integrations
 
